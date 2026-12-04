@@ -3,3 +3,4 @@
 /idk/.env
 .env*
 !.env.example
+.pem

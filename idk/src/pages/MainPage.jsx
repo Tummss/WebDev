@@ -21,6 +21,8 @@ import backdrop from '../assets/img/backdrop.webp'
         }
     }, [])
 
+
+    
     return (
         <div className={styles.container}>
 
